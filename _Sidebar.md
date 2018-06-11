@@ -1,3 +1,3 @@
-Pipeline
-run_pipeline
-SimpleMovingAverage
+* Pipeline
+* run_pipeline
+* SimpleMovingAverage
