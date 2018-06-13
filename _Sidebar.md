@@ -18,6 +18,7 @@
   * factors
     * [SimpleMovingAverage.top](https://github.com/jinyiabc/zipline-sandbox/wiki/SimpleMovingAverage.top-(quantopian.pipeline.factors))
   * [Classifier](https://github.com/jinyiabc/zipline-sandbox/wiki/Classifiers)
+    * [exchange_id](https://github.com/jinyiabc/zipline-sandbox/wiki/exchange_id)
     * [Sector](https://github.com/jinyiabc/zipline-sandbox/wiki/Sector-(quantopian.pipeline.classifiers.fundamentals))
 * [schedule_function](https://github.com/jinyiabc/zipline-sandbox/wiki/schedule_function)
 * [Alphalens](https://github.com/quantopian/alphalens)
