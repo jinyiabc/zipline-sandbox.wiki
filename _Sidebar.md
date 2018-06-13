@@ -19,6 +19,7 @@
   * [Prices](https://github.com/jinyiabc/zipline-sandbox/wiki/prices-(quantopian.research))
   * factors
     * [SimpleMovingAverage.top](https://github.com/jinyiabc/zipline-sandbox/wiki/SimpleMovingAverage.top-(quantopian.pipeline.factors))
+    * [CustomFactor](https://www.quantopian.com/tutorials/pipeline#lesson10)
   * [Classifier](https://github.com/jinyiabc/zipline-sandbox/wiki/Classifiers)
     * [exchange_id](https://github.com/jinyiabc/zipline-sandbox/wiki/exchange_id)
     * [Sector](https://github.com/jinyiabc/zipline-sandbox/wiki/Sector-(quantopian.pipeline.classifiers.fundamentals))
